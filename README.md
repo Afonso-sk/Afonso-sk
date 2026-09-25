@@ -22,7 +22,7 @@ Welcome to my Github 👋<img src="https://github.com/Afonso-sk/Afonso-sk/blob/m
 
 
 
- 💻Junior Cybersecurity Analyst | SOC L1 | SIEM (Wazuh, Splunk) | Incident Response | Log Analysis | Blue Team | Google Cybersecurity Certified
+ 💻Google Cybersecurity Certified
 
 
 
