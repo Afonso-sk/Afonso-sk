@@ -22,7 +22,7 @@ Welcome to my Github 👋<img src="https://github.com/Afonso-sk/Afonso-sk/blob/m
 
 
 
- 💻Google Cybersecurity Certified
+ 💻Administrador de Sistemas | Administrador de Redes | Segurança de Redes |Certificação Google Cybersecurity | Helpdesk
 
 
 
