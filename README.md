@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 ## Hello! 
 Welcome to my Github 👋<img src="https://github.com/Afonso-sk/Afonso-sk/blob/main/web1.gif" width="246px" height="140" align="right" alt="Web-developer"> 
 
-**Sako Afonso Miezi Vuna** 
+**Sako Vuna** 
 
 
 
